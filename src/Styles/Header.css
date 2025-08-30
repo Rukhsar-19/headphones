@@ -1,0 +1,112 @@
+.header {
+  padding: 21px 0;
+  background: linear-gradient(180deg, #d2cdc6 100%, #f5f5f5 100%);
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.header-left .head-logoname {
+  font-size: 1.3vw;
+  color: #52483e;
+  font-weight: 600;
+}
+.header-left img {
+  width: 2vw;
+}
+.header .header-right {
+  display: flex;
+  align-items: center;
+  gap: 4vw;
+  justify-content: flex-end;
+}
+
+.header .header-right .headlist {
+  display: flex;
+  gap: 5vw;
+  align-items: center;
+}
+.header .header-right .headlist li a {
+  text-decoration: none;
+  background: linear-gradient(180deg, #000000 0%, #666666 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1vw;
+  transition: all 0.3s ease;
+}
+.header .header-right .headlist li a:hover {
+  background: linear-gradient(180deg, #8b4513 0%, #d2b48c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  transform: scale(1.05);
+}
+/* .header .header-right .headlist li a */
+
+/* responsiveness */
+.menu-toggle {
+  display: none; /* likely in desktop styles */
+}
+
+/* Initially hidden */
+.header .headlist {
+  display: flex;
+  gap: 5vw;
+  align-items: center;
+}
+
+/* Responsive Menu Toggle */
+@media screen and (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #333;
+  }
+
+  .header .headlist {
+    display: none !important;
+    flex-direction: column;
+    align-items: flex-end;
+    position: absolute;
+    top: 70px;
+    right: 27px;
+
+    background: linear-gradient(180deg, #d2cdc6 100%, #f5f5f5 100%);
+    color: #0c0c0c;
+    gap: 10px !important;
+
+    padding: 10px 20px;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .headlist.show-nav {
+    display: flex !important;
+  }
+
+  .headlist li {
+    width: 100%;
+    display: block;
+  }
+
+  .header-left img {
+    width: 16px;
+  }
+  .header-left .head-logoname {
+    font-size: 12px;
+    color: #52483e;
+    font-weight: 600;
+  }
+  .compare-btn {
+    font-size: 10px !important;
+           padding: 3px 16px;
+  }
+  .header .header-right .headlist li a {
+    font-size: 13px;
+  }
+}

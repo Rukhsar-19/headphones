@@ -1,0 +1,81 @@
+.compare .compare-sectionone .compare-card img {
+  width: 14vw;
+  display: block;
+  margin: auto;
+}
+.compare .compare-sectionone .compare-head {
+  text-align: center;
+  color: #52483e;
+  font-size: 2vw;
+  font-weight: 600;
+}
+.compare .compare-sectionone .compare-card {
+  background: #eaeaea;
+  border-radius: 24px;
+  padding: 25px;
+}
+.compare .compare-sectionone .compare-start {
+  text-align: center;
+  margin: 22px 0;
+  font-size: 1.1vw;
+  color: #8b8782;
+}
+.compare .compare-sectionone .comare-buy {
+  text-align: center;
+}
+.compare .compare-sectionone {
+  background: white;
+  padding: 20px;
+
+  border-radius: 20px;
+}
+.compare .list-compare {
+  margin-top: 33px;
+}
+.compare .list-compare li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 33px;
+  font-size: 1vw;
+  color: #666666;
+}
+.compare .list-compare li img {
+  width: 3vw;
+  margin-bottom: 10px;
+}
+@media screen and (max-width: 768px) {
+  .compare .compare-sectionone .compare-head {
+    font-size: 16px;
+  }
+  .compare .compare-sectionone .compare-card {
+    background-color: white;
+  }
+  .compare .compare-sectionone .compare-card img {
+    width: 300px;
+  }
+  .compare .compare-sectionone .compare-start {
+    font-size: 10px;
+  }
+  .compare .list-compare li img {
+    width: 30px;
+  }
+  .compare .list-compare {
+    margin: 0;
+  }
+  .compare .list-compare li {
+    font-size: 11px;
+    text-align: center;
+  }
+
+  .compare .compare-sectionone {
+    border-radius: 0;
+    border-top-left-radius: 10px;
+    height: 100%;
+  }
+  .row-radius{
+    border-radius:30px;
+    border-top-left-radius: 20px;
+  }
+}

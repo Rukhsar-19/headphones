@@ -1,0 +1,36 @@
+.techspecheader .header {
+  background: none !important;
+}
+.specs-leftside {
+  font-size: 1.9vw;
+  color: #52483e;
+  font-weight: 400;
+  padding: 59px 32px;
+}
+.specs-rightside {
+  padding: 59px 54px;
+}
+.specs-content {
+  line-height: 50px;
+  color: #8b8782;
+  font-size: 1.1vw;
+}
+.specs-row:hover {
+  background: linear-gradient(180deg, #d2cdc6 0%, #f2ebe3 100%);
+  transition: background 0.3s ease-in-out;
+}
+
+@media screen and (max-width: 768px) {
+  .specs-leftside {
+    font-size: 35px;
+    font-weight: 700;
+    padding: 0 50px;
+    padding-top: 32px;
+  }
+  .specs-content {
+    font-size: 19px;
+  }
+  .specs-rightside {
+    padding: 0px 46px;
+  }
+}

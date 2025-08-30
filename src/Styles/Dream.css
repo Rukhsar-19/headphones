@@ -1,0 +1,63 @@
+.dream .dream-background {
+  position: relative;
+  z-index: 9;
+}
+.dream .dream-background .dream-txt {
+  position: absolute;
+  top: 13%;
+  left: 50%;
+  transform: translate(-50%);
+}
+.dream .dream-background img {
+  width: 100%;
+}
+.dream .dream-background .dream-head {
+  color: white;
+  font-weight: bold;
+  font-size: 4.9vw;
+}
+.dream .dream-background .dream-para {
+  color: white;
+  font-size: 1.6vw;
+  text-align: center;
+  margin: 16px 0;
+}
+.buybtn {
+  padding: 10px 39px;
+  color: black;
+  font-size: 1.1vw;
+  border: 2px solid transparent;
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(171deg, #878380 0%, #d2cdc6 100%) border-box;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.buybtn:hover {
+  background: linear-gradient(#918f8f, #696868) padding-box,
+    linear-gradient(171deg, #52483e 0%, #8b8782 100%) border-box;
+  color: #d1cfcd;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.dreambtn {
+  text-align: center;
+}
+@media screen and (max-width: 768px) {
+  .dream .dream-background .dream-head {
+    font-size: 37px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 41px;
+  }
+
+  .dream .dream-background .dream-para {
+    font-size: 12px;
+    margin:7px;
+  }
+  .buybtn {
+    padding: 7px 21px;
+    color: black;
+    font-size: 11px;
+  }
+}

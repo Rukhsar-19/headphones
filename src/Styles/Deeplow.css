@@ -1,0 +1,50 @@
+.deeplow .Features-slides {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(180deg, #d2cdc6 0%, #f8bf93 100%);
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.deeplow .Features-slides .feature-content {
+  color: rgb(59, 59, 59);
+  font-size: 1.4vw;
+  width: 50%;
+  font-weight: 500;
+}
+.deeplow .Features-slides .feature-txt {
+  /* position: absolute;
+  top: 31%;
+  left: 11%;
+  transform: translatex(11px); */
+  margin-left: 77px;
+}
+
+.feature-back {
+  background: linear-gradient(180deg, #d2cdc6 0%, #f2ebe3 100%) !important;
+}
+.Features-slides img {
+  width: 365px;
+}
+.feature-back img {
+  width: 436px !important;
+}
+@media screen and (max-width: 768px) {
+  .deeplow .Features-slides {
+    flex-direction: column;
+  }
+  .deeplow .Features-slides .feature-txt {
+    margin: 29px;
+  }
+  .Features-slides img {
+    width: 194px;
+  }
+  .deeplow .Features-slides .feature-content {
+    font-size: 16px;
+    width: 100%;
+  }
+  .feature-back {
+    flex-direction: column !important;
+  }
+}
